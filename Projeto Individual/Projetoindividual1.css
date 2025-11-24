@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #b6d7ab;
+    padding: 20px;
+    color: #1f1f1f;
+}
+.navbar {
+    background-color: #3c4d2f;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 2px solid #25331f;
+    display:flex;
+    align-items:center;
+}
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c4e17f;
+    text-shadow: 2px 2px 2px #000;
+    display: inline-block;
+}
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    margin-left: auto;
+}
+.navbar ul li {
+    margin-left: 20px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 10px;
+    color: #e8e8e8;
+    border-radius: 5px;
+}
+.navbar ul li a:hover {
+    background-color: #c4e17f;
+    color: #2e3d29;
+}
+
+.introducao {
+    background-color: #f4f4f4;        
+    padding: 30px;
+    margin: 20px auto;
+    border: 2px solid #25331f;        
+    border-radius: 8px;
+    text-align: center;
+    max-width: 800px;              
+    box-shadow: 0 0 15px #25331f;   
+    transition: transform 0.3s ease;  
+}
+
+.introducao:hover {
+    transform: scale(1.02); 
+}
+
+.introducao p {
+    text-align: justify;
+}
+.titulos {
+    flex: 1;        
+    text-align: center;
+}
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.topo img {
+    width: 150px;
+    height: auto;
+    border-radius: 10px;
+}
+
+h1, h2, h3 {
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+.section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.grid-attractions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.card {
+  background-color: #f4f4f4;
+  overflow: hidden;
+  transition: transform 0.3s;
+  border-radius: 8px;
+  border: 4px solid #6d5b36;
+  
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 900px) {
+    .grid-attractions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+
+    .grid-attractions {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+}
+
+
+

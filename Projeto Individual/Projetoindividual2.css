@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #2e3d29;
+    padding: 20px;
+    color: #1f1f1f;
+}
+.navbar {
+    background-color: #3c4d2f;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 2px solid #25331f;
+    display:flex;
+    align-items:center;
+}
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c4e17f;
+    text-shadow: 2px 2px 2px #000;
+    display: inline-block;
+}
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    margin-left: auto;
+}
+.navbar ul li {
+    margin-left: 20px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 10px;
+    color: #e8e8e8;
+    border-radius: 5px;
+}
+.navbar ul li a:hover {
+    background-color: #c4e17f;
+    color: #2e3d29;
+}
+.Titulo {
+    background-color: #eef0e5;
+    border: 2px solid #25331f;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 0 12px #25331f;
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.Titulo h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px #6d5b36;
+}
+
+.Titulo p {
+    text-align: justify;
+    font-size: 18px;
+}
+
+.aventura {
+    background-color: #f4f4f4;
+    border: 2px solid #25331f;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px auto;
+    max-width: 900px;
+    box-shadow: 0 0 12px #25331f;
+}
+
+.aventura h2 {
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 2px #6d5b36;
+}
+
+.aventura p {
+    text-align: justify;
+    margin-bottom: 12px;
+}
+
+.conclusao {
+    background-color: #e4e4d3;
+    border: 2px solid #25331f;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 900px;
+    box-shadow: 0 0 12px #25331f;
+}
+
+.conclusao h2 {
+    margin-bottom: 10px;
+}

@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #352f1c;
+    padding: 20px;
+    color: #1f1f1f;
+}
+.navbar {
+    background-color: #3c4d2f;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 2px solid #25331f;
+    display:flex;
+    align-items:center;
+}
+.navbar .logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #c4e17f;
+    text-shadow: 2px 2px 2px #000;
+    display: inline-block;
+}
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    margin-left: auto;
+}
+.navbar ul li {
+    margin-left: 20px;
+}
+.navbar ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    padding: 5px 10px;
+    color: #e8e8e8;
+    border-radius: 5px;
+}
+.navbar ul li a:hover {
+    background-color: #c4e17f;
+    color: #2e3d29;
+}
+.titulo {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+    background: #ddff9a;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(37, 51, 31, 0.4);
+    border: 3px solid #5a7a42;
+}
+
+.titulo h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #3e542d;
+}
+
+.titulo p {
+    font-size: 18px;
+    text-align: justify;
+}
+.filmes-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px; 
+    max-width: 1200px;
+    
+}
+.filme {
+    background: #ddff9a;
+    border: 2px solid #25331f;
+    border-radius: 12px;
+    margin: 0;
+    padding: 25px;
+    border: 3px solid #5a7a42;
+    
+    
+}
+
+
+.filme h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #3e542d;
+    margin-bottom: 15px;
+}
+
+.filme img {
+    width: 100%;
+    max-width: 260px;
+    display: block;
+    margin: 0 auto 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+}
+
+.filme p {
+    text-align: justify;
+    font-size: 18px;
+}
+
+.Personagens {
+    margin-top: 20px;
+    background: #ddff9a;
+    padding: 15px;
+    border-left: 5px solid #5a7a42;
+    border-right: 5px solid #5a7a42 ;
+    border-radius: 8px;
+}
+
+.Personagens h3 {
+    font-size: 24px;
+}
+
+.Personagens ul {
+    margin-left: 15px;
+}
+
+.Personagens li {
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .titulo {
+        padding: 20px;
+    }
+
+    .filme img {
+        max-width: 100%;
+    }
+}
