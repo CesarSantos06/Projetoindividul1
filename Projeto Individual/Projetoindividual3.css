@@ -93,3 +93,63 @@ img{
     width: 350px;   
     height: auto; 
 }
+@media (max-width: 750px) {
+
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .navbar {
+    flex-direction: row;   
+    flex-wrap: wrap;      
+    justify-content: space-between;
+  }
+
+  .navbar .logo {
+    font-size: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: row;  
+    margin-left: auto;
+    gap: 10px;        
+  }
+
+  .navbar ul li {
+    margin-left: 10px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 5px;
+  }
+  .conteinercentral {
+    padding: 15px;
+    max-width: 100%;
+  }
+
+  .titulo h1 {
+    font-size: 22px;
+  }
+
+  .titulo p {
+    font-size: 14px;
+  }
+
+  .frase p {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .final-msg p {
+    font-size: 16px;
+  }
+
+  img {
+    width: 100%;  
+    max-width: 100%;
+ 
+  }
+
+}

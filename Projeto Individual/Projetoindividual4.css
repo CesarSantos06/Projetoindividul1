@@ -120,27 +120,43 @@ body {
 .Personagens li {
     margin: 8px 0;
 }
-@media (max-width: 600px) {
+@media (max-width: 750px) {
 
-    .navbar {
-        flex-direction: column;
-        text-align: center;
-    }
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
 
-    .nav-links {
-        flex-direction: column;
-        gap: 10px;
-        margin-top: 10px;
-    }
+  .navbar {
+    flex-direction: row;   
+    flex-wrap: wrap;      
+    justify-content: space-between;
+  }
 
-    .titulo {
+  .navbar .logo {
+    font-size: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: row;  
+    margin-left: auto;
+    gap: 10px;        
+  }
+
+  .navbar ul li {
+    margin-left: 10px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 5px;
+  }
+  .titulo {
         padding: 20px;
     }
-
     .filme img {
         max-width: 100%;
     }
-
     .filmesconteiner {
         grid-template-columns: 1fr;
     }

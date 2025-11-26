@@ -105,3 +105,61 @@ img{
 .conclusao h2 {
     margin-bottom: 10px;
 }
+@media (max-width: 750px) {
+
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .navbar {
+    flex-direction: row;   
+    flex-wrap: wrap;      
+    justify-content: space-between;
+  }
+
+  .navbar .logo {
+    font-size: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: row;  
+    margin-left: auto;
+    gap: 10px;        
+  }
+
+  .navbar ul li {
+    margin-left: 10px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 5px;
+  }
+    .Titulo h1 {
+    font-size: 22px;
+  }
+
+  .Titulo p {
+    font-size: 14px;
+  }
+
+  img {
+    width: 100%;  
+    max-width: 100%;
+  }
+
+  .aventura, .conclusao {
+    max-width: 100%;
+    padding: 15px;
+  }
+
+  .aventura h2, .conclusao h2 {
+    font-size: 18px;
+  }
+
+  .aventura p, .conclusao p {
+    font-size: 14px;
+  }
+
+}

@@ -120,25 +120,53 @@ h1, h2, h3 {
 }
 
 
-@media (max-width: 900px) {
-    .grid-attractions {
-        grid-template-columns: repeat(2, 1fr);
-    }
+@media (max-width: 750px) {
+
+  body {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .navbar {
+    flex-direction: row;   
+    flex-wrap: wrap;      
+    justify-content: space-between;
+  }
+
+  .navbar .logo {
+    font-size: 20px;
+  }
+
+  .navbar ul {
+    flex-direction: row;  
+    margin-left: auto;
+    gap: 10px;        
+  }
+
+  .navbar ul li {
+    margin-left: 10px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 5px;
+  }
+  .topo {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .topo img {
+    width: 100px;
+    margin-top: 15px;
+  }
+  .grid-attractions {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .card img {
+    height: auto;
+  }
 }
-
-@media (max-width: 600px) {
-    .nav-links {
-        display: none;
-    }
-
-    .grid-attractions {
-        grid-template-columns: 1fr;
-    }
-
-    .navbar {
-        justify-content: center;
-    }
-}
-
-
 
