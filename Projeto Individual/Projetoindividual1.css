@@ -51,7 +51,7 @@ body {
     border: 2px solid #25331f;        
     border-radius: 8px;
     text-align: center;
-    max-width: 800px;              
+    max-width: 1150px;              
     box-shadow: 0 0 15px #25331f;   
     transition: transform 0.3s ease;  
 }
@@ -106,7 +106,7 @@ h1, h2, h3 {
   overflow: hidden;
   transition: transform 0.3s;
   border-radius: 8px;
-  border: 4px solid #6d5b36;
+  border: 2px solid #25331f;
   
 }
 

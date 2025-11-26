@@ -44,7 +44,7 @@ body {
     color: #2e3d29;
 }
 .titulo {
-    max-width: 900px;
+    max-width: 1150px;
     margin: 40px auto;
     text-align: center;
     background: #ddff9a;
@@ -64,24 +64,20 @@ body {
     font-size: 18px;
     text-align: justify;
 }
-.filmes-container {
-    display: grid;
+.filmesconteiner{
+    display:grid; 
     grid-template-columns: repeat(2, 1fr); 
-    gap: 30px; 
+    gap: 30px;
     max-width: 1200px;
-    
-}
-.filme {
-    background: #ddff9a;
-    border: 2px solid #25331f;
-    border-radius: 12px;
-    margin: 0;
-    padding: 25px;
-    border: 3px solid #5a7a42;
-    
-    
+    margin: 0 auto;
 }
 
+.filme {
+    background: #ddff9a;
+    border: 3px solid #5a7a42;
+    border-radius: 12px;
+    padding: 25px;
+}
 
 .filme h2 {
     text-align: center;
@@ -109,7 +105,7 @@ body {
     background: #ddff9a;
     padding: 15px;
     border-left: 5px solid #5a7a42;
-    border-right: 5px solid #5a7a42 ;
+    border-right: 5px solid #5a7a42;
     border-radius: 8px;
 }
 
@@ -124,7 +120,6 @@ body {
 .Personagens li {
     margin: 8px 0;
 }
-
 @media (max-width: 600px) {
 
     .navbar {
@@ -144,5 +139,9 @@ body {
 
     .filme img {
         max-width: 100%;
+    }
+
+    .filmesconteiner {
+        grid-template-columns: 1fr;
     }
 }
